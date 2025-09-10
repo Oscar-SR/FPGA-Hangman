@@ -20,6 +20,6 @@ The white bars indicate the number of characters in the word to be guessed. When
 
 When the hangman is fully drawn, the game ends and a game-over message is displayed at the bottom of the screen:  
 
-![Game Over Screen](docs/img/game_over.png)
+![Game Over Screen](img/game_over.png)
 
 > **Note:** The images shown above were generated using **artificial intelligence** to provide a cleaner visual representation. They are faithfully inspired by actual screenshots of the program running on the FPGA.
