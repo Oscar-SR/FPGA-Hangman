@@ -1,0 +1,3 @@
+Revision name:      Ahorcado
+Created on:         Wednesday, September 10, 2025
+Based on :          EditorTexto

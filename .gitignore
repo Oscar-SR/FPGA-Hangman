@@ -1,0 +1,40 @@
+# Archivos generados por Quartus (innecesarios en el repo)
+db/
+incremental_db/
+simulation/
+timing/
+testbench/
+output_files/
+*_sim/
+
+# Archivos temporales y de compilación
+*.bak
+*.done
+*.eqn
+*.hex
+*.jdi
+*.pof
+*.qar
+*.qarlog
+*.qws
+*.rpt
+*.smsg
+*.sof
+*.summary
+*.cmp
+*~ 
+
+# Archivos de ejemplo o generados automáticamente
+*_generation_script*
+*_inst.vhd
+*sopc_*
+*.sopc_builder
+
+# Mantener .sdc (constraints), pero ignora si no quieres
+# *.sdc
+
+# Opcional: ignorar logs
+*.log
+
+# Opcional: ignorar outputs de PLL
+PLLJ_PLLSPE_INFO.txt
